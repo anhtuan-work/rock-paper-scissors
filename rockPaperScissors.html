@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=>, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let computerChoice = () => {
+        if (Math.random() * 3 <= 1) {
+          return "Rock";
+        } else if (Math.random() * 3 <= 2) {
+          return "Paper";
+        } else return "Scissors";
+      };
+
+      console.log(computerChoice());
+    </script>
+  </body>
+</html>
